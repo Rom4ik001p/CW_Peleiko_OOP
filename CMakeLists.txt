@@ -1,0 +1,10 @@
+# Сборка на macOS / Linux:  cmake -B build && cmake --build build && ./build/CompoundCalculator
+cmake_minimum_required(VERSION 3.16)
+project(CompoundCalculator CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+file(GLOB SOURCES CompoundCalculator/*.cpp)
+add_executable(CompoundCalculator ${SOURCES})
+if(MSVC)
+    target_compile_options(CompoundCalculator PRIVATE /utf-8)
+endif()
