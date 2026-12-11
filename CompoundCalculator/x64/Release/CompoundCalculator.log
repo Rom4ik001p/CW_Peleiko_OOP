@@ -1,0 +1,17 @@
+﻿  AdminMenu.cpp
+  CalculatorSystem.cpp
+  ConsoleUtils.cpp
+  Deposits.cpp
+  Entity.cpp
+  FinancialInstrument.cpp
+  MenuCommon.cpp
+  PasswordHasher.cpp
+  Report.cpp
+  TaxProfile.cpp
+  User.cpp
+  main.cpp
+  Создание кода
+  Previous IPDB not found, fall back to full compilation.
+  All 1689 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  CompoundCalculator.vcxproj -> H:\kursach\CourseProject_Peleiko\конечные\CompoundCalculator\x64\Release\CompoundCalculator.exe

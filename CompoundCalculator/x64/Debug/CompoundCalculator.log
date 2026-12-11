@@ -1,0 +1,14 @@
+﻿  AdminMenu.cpp
+  CalculatorSystem.cpp
+  ConsoleUtils.cpp
+  Deposits.cpp
+  Entity.cpp
+  FinancialInstrument.cpp
+  MenuCommon.cpp
+  PasswordHasher.cpp
+  Report.cpp
+  TaxProfile.cpp
+  User.cpp
+  main.cpp
+  Создание кода...
+  CompoundCalculator.vcxproj -> H:\kursach\CourseProject_Peleiko\конечные\CompoundCalculator\x64\Debug\CompoundCalculator.exe
